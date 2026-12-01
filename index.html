@@ -21,10 +21,33 @@
         font-weight: 400;
         line-height: 1.4;
       }
+
+      a {
+        color: inherit;
+      }
+
+      .contact {
+        display: grid;
+        grid-template-columns: max-content auto;
+        gap: 3px 16px;
+        margin: 12px 0 0;
+      }
+
+      .contact dd {
+        margin: 0;
+      }
     </style>
   </head>
 
   <body>
-    <main>Jack Douglas works with systems and their discontents</main>
+    <main>
+      Jack Douglas works with systems and their discontents
+      <dl class="contact">
+        <dt>Twitter</dt>
+        <dd><a href="https://x.com/jackddouglas">@jackddouglas</a></dd>
+        <dt>Email</dt>
+        <dd>jack [at] jackddouglas [dot] com</dd>
+      </dl>
+    </main>
   </body>
 </html>
